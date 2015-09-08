@@ -1,5 +1,7 @@
 ## 集成LinkedMe的主要包括两个环节：
+
 （一）提供APP的相关信息；
+
 （二）集成SDK，掌握LinkedMe的API；
 
 ### （一）提供APP的相关信息；
